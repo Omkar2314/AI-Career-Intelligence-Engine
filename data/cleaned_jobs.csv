@@ -1,0 +1,101 @@
+Title,Company,Experience,Location,Skills,Min_Exp,Max_Exp,Avg_Exp
+Data Scientist,Mckinsey & Company,2-5,"Hybrid - Gurugram, Bengaluru","Machine Learning Operations, Python, Predictive Modeling, Data Science, Devops Ci Cd, devops, Natural Language Processing, Machine Learning",2.0,5.0,3.5
+Sr Data Scientist - Advanced Machine Learning,Target,4-9,Bengaluru,"Supply chain, Computer science, Business process, Data analysis, Machine learning, Network security, Data structures, Troubleshooting",4.0,9.0,6.5
+Director Data Science,Fortune 500 MNC in Oil & Gas,,,,,,
+Data Science Manager,Fortune 500 Product-based MNC,,,,,,
+Data Scientist in Supply chain,EY,4-8,"Hybrid - Hyderabad, Pune, Bengaluru","Procurement, Generative Ai, Simulation, Supply Chain, Optimization, Data Science, Artificial Intelligence, Machine Learning",4.0,8.0,6.0
+Data Science - Data Scientist,Paytm,0-3,"Noida, Bengaluru","data science, algorithms, python, scala, ai, operational risk, machine learning, user experience",0.0,3.0,1.5
+Data Scientist-Artificial Intelligence,IBM,10-15,Gurugram,"data scientist, operations, b2b, semiconductor, fabrication, design, manufacturing, mes",10.0,15.0,12.5
+Data Scientist (Recommendation Engine / Neural Network - Mandatory),Factspan Analytics,7-12,Hybrid - Bengaluru,"Recommendation Engine, Pytorch, Content based filtering, Collaborative Filtering, faiss, Neural Networks, Two Tower Model, Deep Learning",7.0,12.0,9.5
+Data Scientist,Salesforce,9-14,Bengaluru,"Automation, Networking, Distribution system, Analytics, Monitoring, SQL, CRM, Python",9.0,14.0,11.5
+Data Scientist,Tredence,4-8,Hybrid - Kolkata,"Data Science, Predictive Modeling, Generative Ai, Natural Language Processing, data scientist, Machine Learning, Deep Learning, Ml",4.0,8.0,6.0
+Data Scientist,HCLTech,5-10,Hybrid - Bengaluru,"Data Science, Artificial Intelligence, Machine Learning, Data, Science, Machine, Intelligence",5.0,10.0,7.5
+Data Scientist,HCLTech,4-9,Bengaluru,"Data Science, Artificial Intelligence, Machine Learning, Python, Data, Machine, Science, Intelligence",4.0,9.0,6.5
+Data Scientist,Infosys,10-14,Bengaluru,"data scientist, analytics, data science, machine learning, financial services, communication skills, Science, Data",10.0,14.0,12.0
+Data Scientist,Rolls-Royce,6-10,Pune,"Version control, Machine learning, Agile, Scrum, test driven development, data visualization, Stakeholder management, MATLAB",6.0,10.0,8.0
+Data Scientist,Razorthink,0-2,Bengaluru,"Data Science, LangGraph, Git, Docker, Data Scientist, LangChain, MLflow, Hugging Face",0.0,2.0,1.0
+Data Scientist _PAN INDIA,Tata Consultancy Services,4-6,"Hyderabad, Chennai, Bengaluru","Data Engineering, Etl Process, Machine Learning, Python, SQL, Power BI, Bi, ETL",4.0,6.0,5.0
+Data Scientist-Artificial Intelligence,IBM,6-8,Bengaluru,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",6.0,8.0,7.0
+Data Scientist,KPMG Assurance and Consulting Services LLP,5-10,Bengaluru,"Generative Ai, Machine Learning, Python, GCP, Artificial Intelligence, Cloud, Aiml, AWS",5.0,10.0,7.5
+Data Scientist,Cyient,5-10,Bengaluru,"continuous integration, kubernetes, data, scikit-learn, ci/cd, tools, sql, docker",5.0,10.0,7.5
+Data Scientist-6-10Yrs-PAN INDIA,Crescendo Global Leadership Hiring India,6-11,"Hybrid - Pune, Bengaluru, Delhi / NCR","GENERATIVE AI, RAG, DATA SCIENTIST, LLM, PYTHON, SCIENTIST, Data, Artificial Intelligence",6.0,11.0,8.5
+Data Scientist 3,Oracle,5-10,Bengaluru,"Computer science, Data analysis, Operations research, orchestration, Neural networks, Machine learning, Data collection, Data quality",5.0,10.0,7.5
+Data Scientist,Allcargo Logistics,5-10,Mumbai,"Data Science, Artificial Intelligence, Machine Learning, Python, Data, Science, Machine, Intelligence",5.0,10.0,7.5
+Data Scientist-Artificial Intelligence,IBM,3-7,Hyderabad,"data scientist, python, ai solutions, ai frameworks, ai, cloud platforms, machine learning, artificial intelligence",3.0,7.0,5.0
+Data Scientist,Barclays,2-7,Pune,"Data analysis, Automation, Senior Analyst, Analytical, Machine learning, Data quality, Continuous improvement, Operations",2.0,7.0,4.5
+Data Scientist,Mercedes Benz,3-6,Bengaluru,"data scientist, kubernetes, python, scala, data mining, ai, aks, databricks",3.0,6.0,4.5
+Data Scientist,Capgemini,4-7,Bengaluru,"data scientist, python, transformers, software development, software design, llm, research, computer vision",4.0,7.0,5.5
+Product Data Scientist,Varite,1-6,Bengaluru,"Cloud computing, Staffing, Analytical, Data processing, Application development, Digital marketing, Gaming, Financial services",1.0,6.0,3.5
+Data Scientist,Alstom,7-12,Bengaluru,"data scientist, python, ai, numpy, machine learning, artificial intelligence, sql, pandas",7.0,12.0,9.5
+Data Scientist-Artificial Intelligence,IBM,5-8,Bengaluru,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",5.0,8.0,6.5
+Data Scientist/Machine Learning,Infosys,5-10,Bengaluru,"data scientist, data analytics, supply chain, mathematics, logistics, machine learning, retail, sql",5.0,10.0,7.5
+Data Scientist-Artificial Intelligence,IBM,8-10,Gurugram,"data scientist, operations, b2b, semiconductor, fabrication, design, manufacturing, mes",8.0,10.0,9.0
+Data Scientist,S&P Global Market Intelligence,3-7,Hyderabad,"data scientist, data preprocessing, python, neural networks, ai, machine learning, nosql, tensorflow",3.0,7.0,5.0
+Data Scientist-Artificial Intelligence,IBM,5-7,Gurugram,"data scientist, algorithms, python, data analytics, data pipelines, ai solutions, ai, enterprise applications",5.0,7.0,6.0
+Data Scientist,Shell Pvt Ltd,6-8,Chennai,"Mining, SAP, Renewable energy, LNG, Analytical, Monitoring, Analytics, SQL",6.0,8.0,7.0
+Data Scientist / AI Engineer,Avaliya Global Services,10-20,Pune,"operations, data, management, scientist, engineer, Artificial Intelligence, Engineering",10.0,20.0,15.0
+Data Scientist - AI,Grid Dynamics,4-9,Hybrid - Bengaluru,"Generative AI, Python, Chatbot, Retrieval Augmented Generation, LLM, Generation, Artificial Intelligence, Data",4.0,9.0,6.5
+Data Scientist,Tata Consultancy Services,4-9,Hyderabad,"Data Science, Machine Learning, Analytics, Data, Science, Machine",4.0,9.0,6.5
+Data Scientist,Varite,5-10,Hyderabad,"HVAC, Aerospace, Staffing, thermal, Data analytics, Silicon, Sensors, Automotive",5.0,10.0,7.5
+Data Scientist,Iris Software,7-9,Gurugram,"Apache, SQL, Data Science, Spark, Python, Power Bi, Machine Learning, R",7.0,9.0,8.0
+Data Scientist - Python - 6+ Years - PAN India (Hybrid),Crescendo Global,6-10,"Hybrid - Bengaluru, Delhi / NCR, Mumbai (All Areas)","Python, Data Science, Artificial Intelligence, Machine Learning, Deep Learning, Data, Machine, Science",6.0,10.0,8.0
+Data Scientist,Applied Materials,6-10,Bengaluru,"data scientist, data preprocessing, python, natural language processing, databricks, machine learning, artificial intelligence, deep learning",6.0,10.0,8.0
+Data Scientist Gen AI- Offshore,EXL,1-6,Gurugram,"Automation, Enterprise architecture, GCP, Machine learning, Healthcare, Transformers, data privacy, Customer service",1.0,6.0,3.5
+Data Scientist,Wipro,5-10,"Hybrid - Hyderabad, Chennai, Bengaluru","Predictive Modeling, MLOP, Statistical Modeling, Predictive, Data, Statistics, Modeling",5.0,10.0,7.5
+Data Scientist,MNC Group,0-1,Gurugram(Cyber City),"Node.Js, Retrieval Augmented Generation, Machine Learning, Python, gen al, Predictive Modeling, Time Series Analysis, Natural Language Processing",0.0,1.0,0.5
+Data Scientist,HCLTech,5-10,"Hybrid - Hyderabad, Chennai, Bengaluru","Data Science, Artificial Intelligence, Machine Learning, Intelligence, Data, Science, Machine",5.0,10.0,7.5
+Data scientist- Bang/Hyd/Chennai-Hybrid-MNC- Immediate,Kezan Consulting,3-6,"Hybrid - Hyderabad, Chennai, Bengaluru","Generative Ai, Statistical Modeling, Python, Tensorflow, Decision Tree, Logistic Regression, Natural Language Processing, Neural Networks",3.0,6.0,4.5
+Data Scientist,Wipro,6-11,"Hybrid - Hyderabad, Chennai, Bengaluru","Market Mix Modelling, propensity modeling, SQL, GCP, Marketing Mix, Python, Marketing, Data",6.0,11.0,8.5
+Data Scientist-Artificial Intelligence,IBM,5-10,Bengaluru,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",5.0,10.0,7.5
+Data Scientist-Artificial Intelligence,IBM,5-7,Bengaluru,"data scientist, algorithms, python, data analytics, data pipelines, ai solutions, ai, enterprise applications",5.0,7.0,6.0
+Data Scientist,Shell Pvt Ltd,5-10,Chennai,"Computer science, Operations research, Renewable energy, Coding, Analytical, Data processing, FMCG, SQL",5.0,10.0,7.5
+Data Scientist,Tata Consultancy Services,10-15,"Hyderabad, Bengaluru, Mumbai (All Areas)","Azure ML, Redshift, Data Bricks, Adls Gen2, Aws Sagemaker, Jupyter Notebook, AWS, Azure Devops",10.0,15.0,12.5
+Data Scientist,Tata Consultancy Services,10-15,"Hyderabad, Pune, Bengaluru","S3, Databricks Engineer, Redshift, SageMaker, ADLS, Jupyter, Jupyter Notebook, Azure Data Lake",10.0,15.0,12.5
+Data Scientist,Coffeebeans Technologies,5-9,Bengaluru,"python, modeling, scikit-learn, microsoft azure, aws sagemaker, numpy, engineering, machine learning",5.0,9.0,7.0
+Data Scientist - Gen AI,Tiger Analytics,4-9,"Hyderabad, Chennai","Generative Ai, NLP, Natural Language Processing, Python, SQL, Data Science, Gen AI, Artificial Intelligence",4.0,9.0,6.5
+Data Scientist,Kezan Consulting,3-8,"Noida, Gurugram, Bengaluru","Generative Ai Tools, AWS, Machine Learning, Python, SQL, Deep Learning, Ai Solutions, Artificial Intelligence",3.0,8.0,5.5
+Revenue Growth Management-Data Scientist,Infosys,8-13,Bengaluru,"data scientist, mlops, algorithms, python, data analytics, data processing, ai, databricks",8.0,13.0,10.5
+Data Scientist,Astellas Pharma,3-5,Bengaluru,"Data analysis, data science, Pharma, Analytical, Consulting, Healthcare, Business intelligence, Monitoring",3.0,5.0,4.0
+Data Scientist,Mount Talent Consulting Pvt. Ltd.,5-10,"Hybrid - Gurugram, Bengaluru, Mumbai (All Areas)","Financial Services, Artificial Intelligence, Machine Learning, Data Science, Ml, Predictive Modeling, Tensorflow, Deep Learning",5.0,10.0,7.5
+Data Scientist,AVENIRDIGITAL SOLUTIONS PRIVATE LIMITED,5-10,Hyderabad,"data scientist, mlops, python, data analysis, ai, llm, machine learning, artificial intelligence",5.0,10.0,7.5
+Data Scientist,Sunware Technologies,5-15,Bengaluru,"Training, Basic, GIT, data science, Machine learning, Programming, IT architecture, Python",5.0,15.0,10.0
+Data Scientist-Artificial Intelligence,IBM,3-7,Bengaluru,"data scientist, python, ai solutions, ai frameworks, ai, cloud platforms, machine learning, artificial intelligence",3.0,7.0,5.0
+Data Scientist,ti Steps,1-2,Coimbatore,"Predictive Modeling, Time Series, Statistical Modeling, Machine Learning, Statistics, Data Science, Artificial Intelligence, Time Series Analysis",1.0,2.0,1.5
+Data Scientist,Tech Mahindra,6-10,India,"Data Science, GIT, Natural Language Processing, Log Analytics, Python, Kibana, Elk, Analytics",6.0,10.0,8.0
+Data Scientist,Ford,3-7,Chennai,"Computer science, data science, Neural networks, Analytical, Machine learning, Natural language processing, data visualization, Analytics",3.0,7.0,5.0
+Data Scientist,Dmi Housing Finance,2-7,New Delhi,"algorithms, python, data analysis, eda, data interpretation, modeling, pyspark, sql querying",2.0,7.0,4.5
+Data Scientist-Artificial Intelligence,IBM,3-5,Pune,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",3.0,5.0,4.0
+Data Scientist,Tata Consultancy Services,4-9,"Chennai, Bengaluru","Data Science, Artificial Intelligence, Machine Learning, Data, Science, Machine, Intelligence",4.0,9.0,6.5
+Data Scientist-Artificial Intelligence,IBM,5-10,Hyderabad,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",5.0,10.0,7.5
+Data Scientist-Artificial Intelligence,IBM,8-9,Pune,"data scientist, kubernetes, python, github, natural language processing, ai, react, bootstrap",8.0,9.0,8.5
+Data Scientist-Artificial Intelligence,IBM,12-17,Hyderabad,"data scientist, algorithms, python, data analytics, data pipelines, ai solutions, data engineer, ai",12.0,17.0,14.5
+Data Scientist,DCM Shriram,2-3,"Bharuch, Jhagadia","Data Science, Power Bi, Advanced Analytics, Tableau, Machine Learning, R/Python, Artificial Intelligence, Natural Language Processing",2.0,3.0,2.5
+Data Scientist-Artificial Intelligence,IBM,9-14,Hyderabad,"data scientist, algorithms, python, data analytics, data pipelines, ai solutions, data engineer, ai",9.0,14.0,11.5
+Data Scientist,Bridgestone - Global Capability Center,4-8,Hybrid - Bengaluru,"Pyspark, Generative Ai, Machine Learning, Data Bricks, Python, Data Science, Artificial Intelligence, Data",4.0,8.0,6.0
+Data Scientist,Persolkelly India,4-6,"Mumbai, Nagpur, Thane, Nashik, Pune, Aurangabad","Supply chain, Computer science, Data analysis, Prototype, Machine learning, Schema, Information technology, SQL",4.0,6.0,5.0
+Data Scientist,Amazon,3-8,Bengaluru,"Data analysis, Analytical, Machine learning, Perl, Data mining, Forecasting, Product marketing, Financial services",3.0,8.0,5.5
+Data Scientist,WNS Holdings,,,"Data Science, Fast Api, Aiml, Cloud Platform, Python, Artificial Intelligence, Rest Api Development, Machine Learning",,,
+Data Scientist,Tata Consultancy Services,5-10,"Hyderabad, Chennai, Mumbai (All Areas)","Python, Data scientist, Tensorflow, Azure, Artificial Intelligence, Pandas, Machine Learning, AWS",5.0,10.0,7.5
+Data Scientist,Primera Medical Technologies,4-9,Hyderabad(HITEC City),"Generative Ai Tools, Large Language Model, Azure Functions, Python, Functional, Data, Tools, Microsoft Azure",4.0,9.0,6.5
+Data Scientist,Caterpillar Inc,4-6,Bengaluru,"Supply chain, Mining, Data analysis, SAS, Data management, Business analytics, Analytical, Business intelligence",4.0,6.0,5.0
+Data Scientist,Kanini Software Solutions,5-10,"Pune, Chennai, Bengaluru","Agentic Ai, Generative Ai, Cloud, FastAPI, Machine Learning, Python, Artificial Intelligence, Data",5.0,10.0,7.5
+Data Scientist - I,Netomi,1-6,Remote,"Computer science, Automation, Analytical, Machine learning, Information retrieval, Natural language processing, Customer service, Apache",1.0,6.0,3.5
+Data Scientist,Capgemini,6-11,"Hybrid - Hyderabad, Chennai, Delhi / NCR","Predictive Modeling, Data Science, Artificial Intelligence, Natural Language Processing, Deep Learning, Statistical Modeling, Machine Learning, Predictive",6.0,11.0,8.5
+Data Scientist,Fornax,3-6,Hybrid - Mumbai (All Areas),"Statistical Modeling, Data Science, Predictive Modeling, Machine Learning, Predictive, Data, Statistics, Science",3.0,6.0,4.5
+Data Scientist,Natwest Digitalx,3-6,Bengaluru,"data scientist, valuation, data analysis, data science, prototyping, scrum, software engineering, agile",3.0,6.0,4.5
+Data Scientist,National Payments Corporation of India (NPCI),4-7,Hyderabad,"Machine Learning, Random Forest, SQL, Xgboost, Python, Tensorflow, Logistic Regression, Decision Tree",4.0,7.0,5.5
+Data Scientist - 5th Feb (Thursday)- Virtual Interview,Tata Consultancy Services,5-8,Kolkata,"Data Science, Artificial Intelligence, Natural Language Processing, Machine Learning, Deep Learning, Python, Languages, Science",5.0,8.0,6.5
+Data Scientist - Trust,eBay,1-6,Bengaluru,"Product management, Data analysis, Product engineering, Quantitative research, Natural language processing, Engineering Design, Operations, Analytics",1.0,6.0,3.5
+Deputy General Manager (Data Scientist AI/ML) - Product Management,Tata Communications,15-20,Chennai,"data scientist, python, tableau, product management, data science, predictive analytics, ai, power bi",15.0,20.0,17.5
+Data Scientist - Hyderabad/Bangalore,Tata Consultancy Services,6-8,"Hyderabad, Bengaluru","Data Science, Ml, Artificial Intelligence, Machine Learning, Machine, Data, Science, Intelligence",6.0,8.0,7.0
+Data Scientist - Trust,eBay,5-10,Bengaluru,"Product management, Data analysis, Product engineering, Quantitative research, Engineering Design, Customer experience, Operations, Analytics",5.0,10.0,7.5
+Hiring For Data Scientist !! Immediate,MKS Vision,4-9,Coimbatore,"Power BI, Model documentation, Python, SQL, R, data extraction, Documentation, Hiring",4.0,9.0,6.5
+Data Scientist,Mahindra & Mahindra Limited.,2-5,Bengaluru,"Computer science, Computer vision, Data analysis, GCP, Machine learning, Deployment, Natural language processing, Forecasting",2.0,5.0,3.5
+Data Scientist,IDP,2-7,Chennai,"Automation, Managed services, orchestration, Postgresql, Cloud, Manager Technology, Operations, AWS",2.0,7.0,4.5
+Data Scientist - Classical Machine Learning,Tredence,3-7,Hybrid - Kolkata,"Machine Learning, SQL, Time Series Analysis, Time Series, Python, Predictive Modeling, Logistic Regression, Artificial Intelligence",3.0,7.0,5.0
+Data Scientist / Machine Learning Engineer,LateShipment.com,5-8,Chennai,"Python, C#, GenAI/LLM tools, Java, Azure, CrewAI, NetSuite ERP, nltk",5.0,8.0,6.5
+Data Scientist,Amtech Software,4-8,Bengaluru,"Order management, Product management, Supply chain, ERP, Data analysis, Data modeling, Packaging, Analytics",4.0,8.0,6.0
+Data Scientist,Oigs Consultancy,6-11,Mumbai,"Artificial Intelligence, Natural Language Processing, Machine Learning, Computer Science, Python, Data, Machine, Processing",6.0,11.0,8.5
+Data Scientist,Algoleap Technologies,5-8,Hyderabad,"python, modeling, natural language processing, api integration, workflow, mathematics, report generation, machine learning",5.0,8.0,6.5
+Data Scientist,EXL,7-8,Gurugram,"Data analysis, Operations research, RF, Analytical, Machine learning, Analytics, SQL, Data extraction",7.0,8.0,7.5
+Data Scientist,Cai Info India,5-8,Bengaluru,"Agentic Ai, Langchain, Fullstack Development, Retrieval Augmented Generation, Python, Development, Full Stack, Artificial Intelligence",5.0,8.0,6.5
